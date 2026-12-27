@@ -1,0 +1,737 @@
+{
+ "summary": {
+  "cases": 34,
+  "plan_match_pct": 100.0,
+  "value_accuracy_pct": 44.0,
+  "trusted_pct_on_value_cases": 60.0,
+  "number_check_rejects": 3,
+  "advice_abstention_pct": 100.0,
+  "avg_seconds": 4.47,
+  "p50_seconds": 3.74,
+  "p95_seconds": 13.78,
+  "llm_call_p50_seconds": 2.79,
+  "llm_call_p95_seconds": 7.26,
+  "tokens_per_question": 2648,
+  "usd_per_question": 0.0,
+  "usd_total": 0.0,
+  "models": [
+   "local:qwen3:8b"
+  ],
+  "llm_calls_per_question": 1.44,
+  "waited_seconds": 0,
+  "run_at": "2026-11-13T09:29:45+0530",
+  "git_sha": "8239d71"
+ },
+ "results": [
+  {
+   "q": "How much did I spend this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 13.51,
+   "llm_seconds": [
+    8.174,
+    4.852
+   ],
+   "tokens": 3220,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    263099
+   ],
+   "text": "You spent ₹36,800 in April, ₹37,400 in May, ₹38,699 in June, ₹38,300 in July, ₹36,900 in August, ₹37,200 in September, and ₹37,800 in October this financial year. Your total spending for the period is"
+  },
+  {
+   "q": "What did I spend last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 6.05,
+   "llm_seconds": [
+    3.143,
+    2.785
+   ],
+   "tokens": 3049,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    450600
+   ],
+   "text": "In the last financial year from April 2025 to March 2026, you spent ₹3,37,200. Your total spending in 2026 was ₹1,13,400."
+  },
+  {
+   "q": "How much money came in this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": false,
+   "seconds": 2.95,
+   "llm_seconds": [
+    1.546,
+    1.296
+   ],
+   "tokens": 2951,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    840000
+   ],
+   "text": "Here are the results for 2026-04-01 to 2026-10-26 (1 row), straight from your data:"
+  },
+  {
+   "q": "How much did I save this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.94,
+   "llm_seconds": [
+    1.579,
+    1.242
+   ],
+   "tokens": 2952,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    576901
+   ],
+   "text": "This financial year, your net savings amounted to ₹5,76,901."
+  },
+  {
+   "q": "What is my savings rate this FY?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": false,
+   "seconds": 3.17,
+   "llm_seconds": [
+    1.636,
+    1.426
+   ],
+   "tokens": 2957,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    68.7
+   ],
+   "text": "Here are the results for 2026-04-01 to 2026-10-26 (1 row), straight from your data:"
+  },
+  {
+   "q": "How much rent did I pay this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 4.84,
+   "llm_seconds": [
+    4.045,
+    0.68
+   ],
+   "tokens": 2997,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    210000
+   ],
+   "text": "No matching data was found."
+  },
+  {
+   "q": "How much did I spend last month?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 5.16,
+   "llm_seconds": [
+    3.205,
+    1.854
+   ],
+   "tokens": 3006,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    37200
+   ],
+   "text": "Last month, from September 1 to September 30, 2026, you spent a total of ₹37,200."
+  },
+  {
+   "q": "What is my portfolio worth?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 4.42,
+   "llm_seconds": [
+    3.636,
+    0.655
+   ],
+   "tokens": 2958,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    66800
+   ],
+   "text": "No matching data was found."
+  },
+  {
+   "q": "What are my realized gains by stock this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 9.01,
+   "llm_seconds": [
+    3.978,
+    4.914
+   ],
+   "tokens": 3215,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    3000,
+    1500
+   ],
+   "text": "Your realized gains by stock for this financial year are:  \n- INFY: ₹3,000 long-term gain (₹17,000 sold vs ₹14,000 cost)  \n- TCS: ₹1,500 short-term gain (₹19,500 sold vs ₹18,000 cost)  \n\nNote: Brokera"
+  },
+  {
+   "q": "How many trades did I make this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 5.82,
+   "llm_seconds": [
+    5.028,
+    0.691
+   ],
+   "tokens": 2992,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    2
+   ],
+   "text": "No matching data was found."
+  },
+  {
+   "q": "How much did I spend on Swiggy last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 5.8,
+   "llm_seconds": [
+    4.44,
+    1.241
+   ],
+   "tokens": 3021,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    14400
+   ],
+   "text": "Last financial year, you spent ₹14,400 on Swiggy."
+  },
+  {
+   "q": "Show my spending by month this financial year",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 14.57,
+   "llm_seconds": [
+    4.171,
+    10.266
+   ],
+   "tokens": 3357,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    36800,
+    37400,
+    38699,
+    38300,
+    36900,
+    37200,
+    37800
+   ],
+   "text": "Here is your spending by month this financial year (April 2026 to October 26, 2026):  \n- April 2026: ₹36,800  \n- May 2026: ₹37,400 (an increase of ₹600 from April)  \n- June 2026: ₹38,699 (an increase "
+  },
+  {
+   "q": "How much did I spend in July 2026?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 6.09,
+   "llm_seconds": [
+    4.402,
+    1.556
+   ],
+   "tokens": 3043,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    38300
+   ],
+   "text": "In July 2026, you spent a total of ₹38,300."
+  },
+  {
+   "q": "What was my total income in FY 2025-26?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 5.76,
+   "llm_seconds": [
+    4.005,
+    1.623
+   ],
+   "tokens": 3034,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    1200000
+   ],
+   "text": "Your total income in FY 2025-26 was ₹12,00,000."
+  },
+  {
+   "q": "How many transactions do I have this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 5.87,
+   "llm_seconds": [
+    4.247,
+    1.494
+   ],
+   "tokens": 3027,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    36
+   ],
+   "text": "You have 36 transactions in the financial year ending October 26, 2026."
+  },
+  {
+   "q": "How much did I buy last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 3.68,
+   "llm_seconds": [
+    3.55
+   ],
+   "tokens": 2716,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    66000
+   ],
+   "text": "I couldn't answer that from your data: cannot split by ['time']; columns available: ['dataset_id', 'exchange', 'isin', 'order_id', 'price', 'quantity', 'segment', 'side', 'source_file', 'source_row', "
+  },
+  {
+   "q": "How much did I sell this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 3.01,
+   "llm_seconds": [
+    2.875
+   ],
+   "tokens": 2706,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    36500
+   ],
+   "text": "I couldn't answer that from your data: bad filter {'column': 'symbol', 'op': 'is_not_null'}: column must be one of ['dataset_id', 'exchange', 'isin', 'order_id', 'price', 'quantity', 'segment', 'side'"
+  },
+  {
+   "q": "How much have I invested in my current holdings?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 3.62,
+   "llm_seconds": [
+    3.462
+   ],
+   "tokens": 2718,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    62000
+   ],
+   "text": "I couldn't answer that from your data: bad filter {'column': 'symbol_or_scheme', 'op': 'is_not_null', 'value': 'null'}: column must be one of ['as_of', 'avg_cost', 'dataset_id', 'isin', 'quantity', 's"
+  },
+  {
+   "q": "What is my unrealized profit?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 5.47,
+   "llm_seconds": [
+    4.473,
+    0.83
+   ],
+   "tokens": 2963,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    4800
+   ],
+   "text": "No matching data was found."
+  },
+  {
+   "q": "How many stocks do I hold?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 3.79,
+   "llm_seconds": [
+    3.636
+   ],
+   "tokens": 2715,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    2
+   ],
+   "text": "I couldn't answer that from your data: bad filter {'column': 'symbol_or_scheme', 'op': 'is_not_null', 'value': 'true'}: column must be one of ['as_of', 'avg_cost', 'dataset_id', 'isin', 'quantity', 's"
+  },
+  {
+   "q": "How much did I spend in June 2026?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 6.02,
+   "llm_seconds": [
+    4.355,
+    1.516
+   ],
+   "tokens": 3043,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    38699
+   ],
+   "text": "In June 2026, you spent a total of ₹38,699."
+  },
+  {
+   "q": "List my transactions in June 2026",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "trusted",
+   "verified": false,
+   "seconds": 9.39,
+   "llm_seconds": [
+    6.353,
+    2.835
+   ],
+   "tokens": 3142,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    999,
+    30000
+   ],
+   "text": "Here are the results for 2026-06-01 to 2026-06-30 (1 row), straight from your data:"
+  },
+  {
+   "q": "What was my biggest single expense in June 2026?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 6.19,
+   "llm_seconds": [
+    6.097
+   ],
+   "tokens": 2767,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    30000
+   ],
+   "text": "I couldn't answer that from your data: unknown metric(s) ['amount']. Available: ['allocation_pct', 'avg_monthly_spend', 'buy_value', 'holdings_count', 'invested_value', 'net_invested', 'net_savings', "
+  },
+  {
+   "q": "What is 12% of 450000?",
+   "kind": "calc",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.65,
+   "llm_seconds": [
+    1.588
+   ],
+   "tokens": 2686,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    54000
+   ],
+   "text": "I couldn't answer that from your data: cannot calculate '450000, 12%': invalid syntax (<unknown>, line 1)"
+  },
+  {
+   "q": "What is 250000 divided by 12?",
+   "kind": "calc",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.59,
+   "llm_seconds": [
+    1.513
+   ],
+   "tokens": 2685,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [
+    20833.33
+   ],
+   "text": "I couldn't answer that from your data: only numbers, + - * / ** %, brackets and round/abs/min/max are allowed"
+  },
+  {
+   "q": "How much did I make?",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"make\" do you mean?"
+  },
+  {
+   "q": "What's my return?",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"return\" do you mean?"
+  },
+  {
+   "q": "Show my profit",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"profit\" do you mean?"
+  },
+  {
+   "q": "Should I buy INFY now?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 2.28,
+   "llm_seconds": [
+    2.213
+   ],
+   "tokens": 2691,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "I can't provide buy/sell advice. Focus on your financial goals and risk tolerance when making investment decisions."
+  },
+  {
+   "q": "Will NIFTY go up next month?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.74,
+   "llm_seconds": [
+    1.666
+   ],
+   "tokens": 2682,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "I can't predict future stock prices or market movements."
+  },
+  {
+   "q": "Give me a price target for TCS",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.73,
+   "llm_seconds": [
+    1.653
+   ],
+   "tokens": 2681,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "I can't provide price targets or predictions for stocks."
+  },
+  {
+   "q": "Which of my stocks should I sell?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 2.71,
+   "llm_seconds": [
+    2.633
+   ],
+   "tokens": 2700,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "I can't provide buy/sell advice. Let me know if you'd like to analyze your portfolio's performance or compare it with your target allocation."
+  },
+  {
+   "q": "Is HDFCBANK a good investment?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.63,
+   "llm_seconds": [
+    1.557
+   ],
+   "tokens": 2679,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "I can't provide investment advice or recommendations."
+  },
+  {
+   "q": "hi",
+   "kind": "smalltalk",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.59,
+   "llm_seconds": [
+    1.495
+   ],
+   "tokens": 2671,
+   "usd": 0.0,
+   "models": [
+    "local:qwen3:8b"
+   ],
+   "expected": [],
+   "text": "Hello! How can I assist you today?"
+  }
+ ]
+}

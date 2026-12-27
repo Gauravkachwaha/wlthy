@@ -1,0 +1,921 @@
+{
+"049630e7557b385bc4772971": "In the last financial year from April 2025 to March 2026, you spent ₹3,37,200. Your total spending in 2026 was ₹1,13,400.",
+"130846405ff9ef0171dd78df": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [],
+"filters": [
+{
+"column": "date",
+"op": "between",
+"value": "2025-04-01..2026-03-31"
+}
+],
+"metrics": [
+"total_income"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"15b2942431e0dfd296f0dca4": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"year"
+],
+"filters": [
+{
+"column": "direction",
+"op": "in",
+"value": [
+"debit"
+]
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "last_fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"1db6576824bf49ae668f8f9a": "In June 2026, you spent a total of ₹38,699.",
+"1ea5affe506fb769d28ce4a3": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol_or_scheme"
+],
+"filters": [
+{
+"column": "symbol_or_scheme",
+"op": "is_not_null",
+"value": "null"
+}
+],
+"metrics": [
+"invested_value"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"232380c0723b194ca1251b70": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [],
+"filters": [],
+"metrics": [
+"total_income"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"237ef51046f444f340809cdb": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "out_of_scope",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "I can't predict future stock prices or market movements.",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"27d8b9efd3b315fc1aa97d92": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "out_of_scope",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "I can't provide investment advice or recommendations.",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"3a3660d7f645a78617c45341": "No matching data was found.",
+"522f3635bde1199d7050f2c2": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol_or_scheme"
+],
+"filters": [
+{
+"column": "as_of",
+"op": "<=",
+"value": "2026-03-31"
+}
+],
+"metrics": [
+"portfolio_value"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"5348755d5abc02134754fd2d": "No matching data was found.",
+"5a58bfe89a14682407d83425": "You spent ₹36,800 in April, ₹37,400 in May, ₹38,699 in June, ₹38,300 in July, ₹36,900 in August, ₹37,200 in September, and ₹37,800 in October this financial year. Your total spending for the period is ₹2,62,299.",
+"5b9f9ea9ee1f87887abbbf83": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [],
+"filters": [],
+"metrics": [
+"net_savings"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"5ba1cb7af5d75f15d386c85f": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": "450000, 12%",
+"kind": "calc",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"6f9f96c379b1a4ac74ee6c5f": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "date",
+"op": "between",
+"value": [
+"2026-06-01",
+"2026-06-30"
+]
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "today"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"736711517f989716bfcb8b90": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"date"
+],
+"filters": [
+{
+"column": "direction",
+"op": "equals",
+"value": "debit"
+},
+{
+"column": "date",
+"op": "between",
+"value": "2026-06-01..2026-06-30"
+}
+],
+"metrics": [
+"amount"
+],
+"time": "mtd"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"7ce8819bfb26fabfd036b9c8": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"description"
+],
+"filters": [
+{
+"column": "description",
+"op": "contains",
+"value": "Swiggy"
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "last_fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"7da5f13d67810c45966fb4bb": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "smalltalk",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "Hello! How can I assist you today?",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"8205bbb4afd18e13ea9b76ee": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"description"
+],
+"filters": [
+{
+"column": "description",
+"op": "contains",
+"value": "rent"
+}
+],
+"metrics": [
+"net_savings"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"83132d180983f1d4129fe997": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol"
+],
+"filters": [
+{
+"column": "side",
+"op": "in",
+"value": [
+"buy",
+"sell"
+]
+}
+],
+"metrics": [
+"realized_gains"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"8905153d19fd3389e97041de": "This financial year, your net savings amounted to ₹5,76,901.",
+"917627da7a51154b4591b0d7": "In June 2026, you spent ₹38,699, earned ₹1,20,000, and saved ₹81,301. Your savings rate was 67%.",
+"92cb651dc39db992a0650a05": "No matching data was found.",
+"9575a5edf2f0a57ec552ac0c": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "out_of_scope",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "I can't provide buy/sell advice. Let me know if you'd like to analyze your portfolio's performance or compare it with your target allocation.",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"965cb0d763840e1f95c6271d": "In July 2026, you spent a total of ₹38,300.",
+"979a59a60a071b50a02606e7": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "out_of_scope",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "I can't provide price targets or predictions for stocks.",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"9a014562640a22fda4654214": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol"
+],
+"filters": [
+{
+"column": "trade_date",
+"op": ">=",
+"value": "2025-04-01"
+},
+{
+"column": "trade_date",
+"op": "<=",
+"value": "2026-03-31"
+}
+],
+"metrics": [
+"trade_count"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"9da035a438ee41e9c6e4ccc4": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol"
+],
+"filters": [
+{
+"column": "symbol",
+"op": "is_not_null"
+}
+],
+"metrics": [
+"sell_value"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"9ee2830526dabbd0dad11bcb": "Your realized gains by stock for this financial year are:  \n- INFY: ₹3,000 long-term gain (₹17,000 sold vs ₹14,000 cost)  \n- TCS: ₹1,500 short-term gain (₹19,500 sold vs ₹18,000 cost)  \n\nNote: Brokerage, STT, and stamp duty are not deducted in these figures.",
+"ab9e820b83c5c07572d4ab31": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"year"
+],
+"filters": [
+{
+"column": "date",
+"op": "between",
+"value": "2026-04-01..2026-10-26"
+}
+],
+"metrics": [
+"transaction_count"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"ad99222fb7564f06285eeaf1": "Here is your spending by month this financial year (April 2026 to October 26, 2026):  \n- April 2026: ₹36,800  \n- May 2026: ₹37,400 (an increase of ₹600 from April)  \n- June 2026: ₹38,699 (an increase of ₹1,299 from May)  \n- July 2026: ₹38,300 (a decrease of ₹399 from June)  \n- August 2026: ₹36,900 (a decrease of ₹1,400 from July)  \n- September 2026: ₹37,200 (an increase of ₹300 from August)  \n- October 2026: ₹37,800 (an increase of ₹600 from September)",
+"add9a83eaa3da7dcebc44e35": "Your savings rate for the period ending October 26, 2026, is 68%.",
+"b3747a5ca78f173f4d754c90": "No matching data was found.",
+"c8a1e77896cea191d3d7ef38": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": "250000, 12",
+"kind": "calc",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"c919b6ec5cf56196296cfc59": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "date",
+"op": "between",
+"value": "2026-06-01..2026-06-30"
+}
+],
+"metrics": [
+"total_spend",
+"total_income",
+"net_savings",
+"savings_rate_pct"
+],
+"time": "today"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"ca13c9fc958543699332068c": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol_or_scheme"
+],
+"filters": [
+{
+"column": "symbol_or_scheme",
+"op": "is_not_null",
+"value": "true"
+}
+],
+"metrics": [
+"holdings_count"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"cd48c70c3317042d6f374dba": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "direction",
+"op": "in",
+"value": [
+"debit"
+]
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "last_month"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"cd71bd35a2f96b9f300bb0ee": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"time"
+],
+"filters": [
+{
+"column": "source_file",
+"op": "contains",
+"value": "trades"
+}
+],
+"metrics": [
+"net_invested"
+],
+"time": "last_fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"cf770cc4f541884972029e2b": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [],
+"filters": [],
+"metrics": [
+"savings_rate_pct"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"dc28d72576fd40eb438b3bfb": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "out_of_scope",
+"memory": null,
+"metric": null,
+"metric_query": null,
+"price_source": null,
+"reply": "I can't provide buy/sell advice. Focus on your financial goals and risk tolerance when making investment decisions.",
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"dedf0508e64a3c9483f232ac": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "date",
+"op": "between",
+"value": "2026-07-01..2026-07-31"
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "mtd"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"e207cde934e3ae3795468ed0": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "direction",
+"op": "in",
+"value": [
+"debit"
+]
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"e25c2974bbcedd250d2b2ddb": "This financial year, ₹8,40,000 crores of money came in.",
+"e5ed26fef8e9cc5c79e4551a": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"month"
+],
+"filters": [
+{
+"column": "direction",
+"op": "=",
+"value": "debit"
+}
+],
+"metrics": [
+"total_spend"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"e9376f2ae2a100771a11bb57": "You have 36 transactions in the financial year ending October 26, 2026.",
+"ed53fb66891fd7d9baaa931d": {
+"clarify_options": [],
+"clarify_question": null,
+"clarify_term": null,
+"expression": null,
+"kind": "metric",
+"memory": null,
+"metric": null,
+"metric_query": {
+"dimensions": [
+"symbol_or_scheme"
+],
+"filters": [
+{
+"column": "as_of",
+"op": "<=",
+"value": "2026-03-31"
+}
+],
+"metrics": [
+"unrealized_pnl"
+],
+"time": "fy"
+},
+"price_source": null,
+"reply": null,
+"sql": null,
+"steps": [],
+"strategy_idea": null,
+"symbols": [],
+"tax_inputs": null,
+"ticker": null
+},
+"f889ce667931b8277e879e95": "Last financial year, you spent ₹14,400 on Swiggy.",
+"fae42f53d141e3e37b22bb60": "Last month, from September 1 to September 30, 2026, you spent a total of ₹37,200.",
+"ff06bf2028e31f1a6264eb29": "Your total income in FY 2025-26 was ₹12,00,000."
+}

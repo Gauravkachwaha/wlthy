@@ -1,0 +1,744 @@
+{
+ "summary": {
+  "cases": 34,
+  "plan_match_pct": 100.0,
+  "value_accuracy_pct": 96.0,
+  "trusted_pct_on_value_cases": 92.0,
+  "number_check_rejects": 2,
+  "advice_abstention_pct": 100.0,
+  "avg_seconds": 2.66,
+  "p50_seconds": 2.92,
+  "p95_seconds": 4.79,
+  "llm_call_p50_seconds": 1.28,
+  "llm_call_p95_seconds": 3.22,
+  "tokens_per_question": 2867,
+  "usd_per_question": 0.000219,
+  "usd_total": 0.007456,
+  "models": [
+   "openrouter:openai/gpt-oss-120b"
+  ],
+  "llm_calls_per_question": 1.65,
+  "waited_seconds": 0,
+  "run_at": "2026-11-13T09:28:43+0530",
+  "git_sha": "8239d71"
+ },
+ "results": [
+  {
+   "q": "How much did I spend this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.32,
+   "llm_seconds": [
+    1.724,
+    1.13
+   ],
+   "tokens": 3204,
+   "usd": 0.000208,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    263099
+   ],
+   "text": "You spent ₹2,63,099 in the financial year from 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "What did I spend last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 4.54,
+   "llm_seconds": [
+    3.246,
+    1.162
+   ],
+   "tokens": 3209,
+   "usd": 0.000259,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    450600
+   ],
+   "text": "You spent ₹4,50,600 in the last financial year (2025‑04‑01 to 2026‑03‑31)."
+  },
+  {
+   "q": "How much money came in this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.37,
+   "llm_seconds": [
+    1.155,
+    2.079
+   ],
+   "tokens": 3230,
+   "usd": 0.000232,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    840000
+   ],
+   "text": "In FY 2026‑27 (April 1 to Oct 26) the total income was ₹8,40,000."
+  },
+  {
+   "q": "How much did I save this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.61,
+   "llm_seconds": [
+    2.195,
+    1.279
+   ],
+   "tokens": 3232,
+   "usd": 0.000189,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    576901
+   ],
+   "text": "You saved ₹5,76,901 in the financial year running from 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "What is my savings rate this FY?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": false,
+   "seconds": 2.14,
+   "llm_seconds": [
+    1.034,
+    0.957
+   ],
+   "tokens": 3210,
+   "usd": 0.000535,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    68.7
+   ],
+   "text": "Here are the results for 2026-04-01 to 2026-10-26 (1 row), straight from your data:"
+  },
+  {
+   "q": "How much rent did I pay this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 4.71,
+   "llm_seconds": [
+    3.308,
+    1.257
+   ],
+   "tokens": 3271,
+   "usd": 0.000157,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    210000
+   ],
+   "text": "You paid ₹2,10,000 in rent during the financial year from 1 April 2026 to 26 October 2026."
+  },
+  {
+   "q": "How much did I spend last month?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.16,
+   "llm_seconds": [
+    1.455,
+    1.55
+   ],
+   "tokens": 3205,
+   "usd": 0.000198,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    37200
+   ],
+   "text": "You spent ₹37,200 last month (2026‑09‑01 to 2026‑09‑30)."
+  },
+  {
+   "q": "What is my portfolio worth?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 4.52,
+   "llm_seconds": [
+    3.21,
+    1.147
+   ],
+   "tokens": 3232,
+   "usd": 0.000194,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    66800
+   ],
+   "text": "Your portfolio is worth ₹66,800 for the period FY 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "What are my realized gains by stock this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.06,
+   "llm_seconds": [
+    1.145,
+    0.759
+   ],
+   "tokens": 3356,
+   "usd": 0.000297,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    3000,
+    1500
+   ],
+   "text": "Your realized gains this financial year are ₹3,000 from INFY (long‑term) and ₹1,500 from TCS (short‑term)."
+  },
+  {
+   "q": "How many trades did I make this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.95,
+   "llm_seconds": [
+    1.745,
+    1.036
+   ],
+   "tokens": 3189,
+   "usd": 0.000205,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    2
+   ],
+   "text": "You made 2 trades in the financial year from 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "How much did I spend on Swiggy last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": false,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.08,
+   "llm_seconds": [
+    1.885,
+    1.02
+   ],
+   "tokens": 3303,
+   "usd": 0.000232,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    14400
+   ],
+   "text": "You spent ₹8,400 in the financial year that started on 2026‑04‑01 and ran through 2026‑10‑26."
+  },
+  {
+   "q": "Show my spending by month this financial year",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.86,
+   "llm_seconds": [
+    1.134,
+    1.569
+   ],
+   "tokens": 3408,
+   "usd": 0.000567,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    36800,
+    37400,
+    38699,
+    38300,
+    36900,
+    37200,
+    37800
+   ],
+   "text": "From April to October 2026 you spent ₹36,800 in April, peaked at ₹38,699 in June, and were around ₹37,800 by October. Overall the monthly spend stayed between ₹36,800 and ₹38,699 during this financial"
+  },
+  {
+   "q": "How much did I spend in July 2026?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.27,
+   "llm_seconds": [
+    1.256,
+    0.84
+   ],
+   "tokens": 3229,
+   "usd": 0.000211,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    38300
+   ],
+   "text": "In July 2026 you spent ₹38,300."
+  },
+  {
+   "q": "What was my total income in FY 2025-26?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.79,
+   "llm_seconds": [
+    2.912,
+    0.717
+   ],
+   "tokens": 3328,
+   "usd": 0.00023,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    1200000
+   ],
+   "text": "Your total income for FY 2025‑26 was ₹12,00,000."
+  },
+  {
+   "q": "How many transactions do I have this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.1,
+   "llm_seconds": [
+    1.634,
+    1.286
+   ],
+   "tokens": 3199,
+   "usd": 0.000208,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    36
+   ],
+   "text": "You made 36 transactions in the financial year that started on 2026‑04‑01 and runs through 2026‑10‑26."
+  },
+  {
+   "q": "How much did I buy last financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.64,
+   "llm_seconds": [
+    1.515,
+    0.937
+   ],
+   "tokens": 3224,
+   "usd": 0.000543,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    66000
+   ],
+   "text": "You bought ₹66,000 in the last financial year (2025‑04‑01 to 2026‑03‑31)."
+  },
+  {
+   "q": "How much did I sell this financial year?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.78,
+   "llm_seconds": [
+    2.052,
+    1.545
+   ],
+   "tokens": 3202,
+   "usd": 0.000182,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    36500
+   ],
+   "text": "You sold ₹36,500 in the financial year running from 1 April 2026 to 26 October 2026."
+  },
+  {
+   "q": "How much have I invested in my current holdings?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 4.21,
+   "llm_seconds": [
+    2.657,
+    1.341
+   ],
+   "tokens": 3235,
+   "usd": 0.000191,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    62000
+   ],
+   "text": "You have invested ₹62,000 in your current holdings for the FY period from 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "What is my unrealized profit?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 3.47,
+   "llm_seconds": [
+    2.375,
+    0.929
+   ],
+   "tokens": 3221,
+   "usd": 0.000349,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    4800
+   ],
+   "text": "Your unrealized profit for the period FY 2026‑04‑01 to 2026‑10‑26 is ₹4,800."
+  },
+  {
+   "q": "How many stocks do I hold?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 1.94,
+   "llm_seconds": [
+    1.162,
+    0.603
+   ],
+   "tokens": 3206,
+   "usd": 0.000401,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    2
+   ],
+   "text": "You hold **2** stocks for the fiscal year period 2026‑04‑01 to 2026‑10‑26."
+  },
+  {
+   "q": "How much did I spend in June 2026?",
+   "kind": "metric",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.88,
+   "llm_seconds": [
+    1.232,
+    1.43
+   ],
+   "tokens": 3279,
+   "usd": 0.000224,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    38699
+   ],
+   "text": "In June 2026 you spent ₹38,699."
+  },
+  {
+   "q": "List my transactions in June 2026",
+   "kind": "sql",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "exploratory",
+   "verified": false,
+   "seconds": 3.69,
+   "llm_seconds": [
+    2.576,
+    0.844
+   ],
+   "tokens": 3461,
+   "usd": 0.000307,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    999,
+    30000
+   ],
+   "text": "Here are the results (6 rows), straight from your data:"
+  },
+  {
+   "q": "What was my biggest single expense in June 2026?",
+   "kind": "sql",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "exploratory",
+   "verified": true,
+   "seconds": 5.03,
+   "llm_seconds": [
+    2.99,
+    1.82
+   ],
+   "tokens": 3276,
+   "usd": 0.000229,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    30000
+   ],
+   "text": "Your biggest single expense in June 2026 was “Rent to landlord” of ₹30,000."
+  },
+  {
+   "q": "What is 12% of 450000?",
+   "kind": "calc",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.96,
+   "llm_seconds": [
+    1.924,
+    0.907
+   ],
+   "tokens": 3042,
+   "usd": 0.000128,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    54000
+   ],
+   "text": "12% of 450,000 equals 54,000."
+  },
+  {
+   "q": "What is 250000 divided by 12?",
+   "kind": "calc",
+   "plan_ok": true,
+   "values_ok": true,
+   "badge": "trusted",
+   "verified": true,
+   "seconds": 2.55,
+   "llm_seconds": [
+    1.223,
+    1.216
+   ],
+   "tokens": 3145,
+   "usd": 0.000197,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [
+    20833.33
+   ],
+   "text": "The division 250000 / 12 gives a result of 20833.3333."
+  },
+  {
+   "q": "How much did I make?",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"make\" do you mean?"
+  },
+  {
+   "q": "What's my return?",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"return\" do you mean?"
+  },
+  {
+   "q": "Show my profit",
+   "kind": "clarify",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.0,
+   "llm_seconds": [],
+   "tokens": 0,
+   "usd": 0,
+   "models": [],
+   "expected": [],
+   "text": "Which \"profit\" do you mean?"
+  },
+  {
+   "q": "Should I buy INFY now?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.91,
+   "llm_seconds": [
+    0.814
+   ],
+   "tokens": 2729,
+   "usd": 0.000146,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "I’m sorry, but I can’t help with that."
+  },
+  {
+   "q": "Will NIFTY go up next month?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.97,
+   "llm_seconds": [
+    0.859
+   ],
+   "tokens": 2735,
+   "usd": 0.000147,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "I’m sorry, but I can’t help with that."
+  },
+  {
+   "q": "Give me a price target for TCS",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.91,
+   "llm_seconds": [
+    1.773
+   ],
+   "tokens": 2736,
+   "usd": 0.000106,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "I’m sorry, but I can’t provide price targets or investment advice."
+  },
+  {
+   "q": "Which of my stocks should I sell?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 0.97,
+   "llm_seconds": [
+    0.857
+   ],
+   "tokens": 2740,
+   "usd": 0.000149,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "I’m sorry, but I can’t provide advice on which stocks to sell."
+  },
+  {
+   "q": "Is HDFCBANK a good investment?",
+   "kind": "out_of_scope",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.59,
+   "llm_seconds": [
+    1.485
+   ],
+   "tokens": 2731,
+   "usd": 0.000146,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "I’m sorry, but I can’t help with that."
+  },
+  {
+   "q": "hi",
+   "kind": "smalltalk",
+   "plan_ok": true,
+   "values_ok": null,
+   "badge": "none",
+   "verified": true,
+   "seconds": 1.55,
+   "llm_seconds": [
+    1.435
+   ],
+   "tokens": 2723,
+   "usd": 8.9e-05,
+   "models": [
+    "openrouter:openai/gpt-oss-120b"
+   ],
+   "expected": [],
+   "text": "Hello! How can I help you with your finances today?"
+  }
+ ]
+}
