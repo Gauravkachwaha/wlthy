@@ -12,7 +12,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gauravkachwaha/wlthy.git"><img alt="CI"></a>
   <img alt="tests" src="https://img.shields.io/badge/tests-269%20passing-brightgreen">
   <img alt="python" src="https://img.shields.io/badge/python-3.11-3776AB">
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-blue"></a>
