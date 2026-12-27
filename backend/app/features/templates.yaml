@@ -1,0 +1,53 @@
+# templates.yaml - ready-made dashboards for an individual investor: portfolio, spending, capital gains.
+#
+# A template never hard-codes column names. It lists the **slots** it needs ("a date", "an amount", "a region"),
+# each with a role (date / measure / dimension / id) and names files often use for it. Applying a template
+# (templates.py) fills the slots from one table of the workspace (suggested from the Semantic Builder's column roles,
+# confirmed by the user), saves the template's metrics as workspace metrics, and adds the tiles.
+#
+#   slots:    name, role, description, names (to match column names), optional (tiles needing it are skipped)
+#   metrics:  SQL with {slot} placeholders; becomes a workspace metric "<metric>_<table>" with date = the date slot
+#   tiles:    metrics (template or built-in), dimensions (a column "{slot}", or month / year), layout [x, y, w, h]
+#   table:    retail templates read a fixed table with built-in metrics (metrics.yaml) and need no slots
+#   time:     the dashboard's starting period
+
+# ── Retail (your own money; built-in metrics on the standard tables) ─────────────────
+
+portfolio:
+  title: Portfolio
+  audience: retail
+  description: What you own today, what it cost, and how it is spread.
+  table: holdings
+  time: fy
+  tiles:
+    - {title: Portfolio value, kind: kpi, metrics: [portfolio_value], layout: [0, 0, 3, 3]}
+    - {title: Invested, kind: kpi, metrics: [invested_value], layout: [3, 0, 3, 3]}
+    - {title: Unrealized P&L, kind: kpi, metrics: [unrealized_pnl], layout: [6, 0, 3, 3]}
+    - {title: Unrealized P&L %, kind: kpi, metrics: [unrealized_pnl_pct], layout: [9, 0, 3, 3]}
+    - {title: Allocation, kind: donut, metrics: [allocation_pct], dimensions: [symbol_or_scheme], layout: [0, 3, 6, 6]}
+    - {title: Holdings, kind: table, metrics: [portfolio_value, unrealized_pnl], dimensions: [symbol_or_scheme], layout: [6, 3, 6, 6]}
+
+spending:
+  title: Spending
+  audience: retail
+  description: Money in, money out and savings rate, month by month.
+  table: transactions
+  time: fy
+  tiles:
+    - {title: Spent, kind: kpi, metrics: [total_spend], layout: [0, 0, 3, 3]}
+    - {title: Money in, kind: kpi, metrics: [total_income], layout: [3, 0, 3, 3]}
+    - {title: Saved, kind: kpi, metrics: [net_savings], layout: [6, 0, 3, 3]}
+    - {title: Savings rate, kind: kpi, metrics: [savings_rate_pct], layout: [9, 0, 3, 3]}
+    - {title: In vs out by month, kind: bar, metrics: [total_income, total_spend], dimensions: [month], layout: [0, 3, 12, 5]}
+    - {title: Biggest spends, kind: table, metrics: [total_spend], dimensions: [description], layout: [0, 8, 12, 6]}
+
+capital_gains:
+  title: Capital gains (FY)
+  audience: retail
+  description: Realized short and long term gains this financial year (FIFO), by stock.
+  table: trades
+  time: fy
+  tiles:
+    - {title: Realized gains, kind: kpi, metrics: [realized_gains], layout: [0, 0, 6, 3]}
+    - {title: Trades, kind: kpi, metrics: [trade_count], layout: [6, 0, 6, 3]}
+    - {title: Gains by stock, kind: table, metrics: [realized_gains], dimensions: [symbol], layout: [0, 3, 12, 6]}
